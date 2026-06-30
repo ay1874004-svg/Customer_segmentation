@@ -54,7 +54,7 @@ Customer-Segmentation/
 │   └── scaler.pkl
 │
 ├── dashboard/
-│   └── Customer Dashboard.pbix
+│   └── PowerBi.png
 │
 ├── README.md
 └── LICENSE
